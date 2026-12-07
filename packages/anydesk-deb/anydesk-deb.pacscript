@@ -9,3 +9,5 @@ sha256sums=("a9cb4864eecf2a9d8b9e1cb3a152d25a90a5c86045279be3edd6c35264a52fb0")
 arch=('amd64')
 incompatible=("debian:trixie")
 maintainer=("Oren Klopfer <oren@taumoda.com>")
+
+# ci matrix probe: anydesk-deb
