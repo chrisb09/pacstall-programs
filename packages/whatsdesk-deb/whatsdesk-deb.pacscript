@@ -7,3 +7,5 @@ arch=('amd64')
 source=("https://zerkc.gitlab.io/whatsdesk/downloads/whatsdesk_${pkgver}_amd64.deb")
 sha256sums=("ce1d579ebb3a7919b248737258860afe676b95a1bd456219de85a833067a9284")
 url='https://gitlab.com/zerkc/whatsdesk'
+
+# ci matrix probe: whatsdesk-deb
