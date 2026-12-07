@@ -19,3 +19,5 @@ package() {
   install -Dm755 "${srcdir}"/bun-linux-*/bun "${pkgdir}/usr/bin/bun"
   ln -sf "/usr/bin/bun" "${pkgdir}/usr/bin/bunx"
 }
+
+# ci matrix probe: bun-bin
