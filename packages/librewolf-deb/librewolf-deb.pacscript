@@ -12,3 +12,5 @@ sha256sums_amd64=("ab4d268abe66d0ebcfe99cdc415330e9277abf7f253b050d3b694b2e1af03
 source_arm64=("https://repo.librewolf.net/pool/${gives}-${pkgver}-linux-arm64-deb.deb")
 sha256sums_arm64=("2be6f0707565d92874ee98b41fa0558a740da8284dfd8d35f11c79414a61295d")
 repology=("project: librewolf")
+
+# ci matrix probe: librewolf-deb
