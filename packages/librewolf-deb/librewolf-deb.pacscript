@@ -1,5 +1,5 @@
 pkgname="librewolf-deb"
-pkgver="140.0.4-1"
+pkgver="161.0.1-1"
 gives="librewolf"
 arch=("amd64" "arm64")
 replaces=("${gives}")
@@ -8,9 +8,9 @@ breaks=("${gives}-app" "${gives}-bin" "${gives}-git")
 maintainer=("Oren Klopfer <oren@taumoda.com>" "James Ed Randson <jimedrand@disroot.org>")
 incompatible=("debian:buster" "debian:bullseye" "debian:bookworm" "debian:trixie" "debian:sid")
 source_amd64=("https://repo.librewolf.net/pool/${gives}-${pkgver}-linux-x86_64-deb.deb")
-sha256sums_amd64=("ab4d268abe66d0ebcfe99cdc415330e9277abf7f253b050d3b694b2e1af03710")
+sha256sums_amd64=("df0ad553f9ddfe5c12ce9f4e218f8fa2602e6bc3543fba28d45b69c15ed09da9")
 source_arm64=("https://repo.librewolf.net/pool/${gives}-${pkgver}-linux-arm64-deb.deb")
-sha256sums_arm64=("2be6f0707565d92874ee98b41fa0558a740da8284dfd8d35f11c79414a61295d")
+sha256sums_arm64=("9f25a62edf3a4f154750891aa631c33229485b294c24ad4a9b91a374225728c8")
 repology=("project: librewolf")
 
 # ci matrix probe: librewolf-deb
