@@ -8,3 +8,5 @@ compatible=("ubuntu:noble")
 source=("https://www.starnet.com/files/private/FastX-client/fastx5-client_${pkgver}_amd64.deb")
 sha256sums=("1ef6b7918234eb8c04d2afe2cbfccd8737f3171302e02435a6c2389f97af7c87")
 url='https://www.starnet.com/fastx/'
+
+# ci matrix probe: fastx5-client-deb
