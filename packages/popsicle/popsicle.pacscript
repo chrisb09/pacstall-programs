@@ -20,3 +20,5 @@ package() {
   cd "${pkgname}~${pkgver}"
   make install DESTDIR="${pkgdir}"
 }
+
+# ci matrix probe: popsicle
