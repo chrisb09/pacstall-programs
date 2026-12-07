@@ -8,3 +8,5 @@ pkgdesc="Free and open source software for live streaming and screen recording"
 sha256sums=("a3bb1b0176604dad9e22710e057f0fdd76e8afb600e0e1914c30464ae49908e8")
 compatible=("ubuntu:noble")
 license=('GPL-2.0-only')
+
+# ci matrix probe: obs-studio-deb
