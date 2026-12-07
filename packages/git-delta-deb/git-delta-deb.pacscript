@@ -9,3 +9,5 @@ sha256sums=("ea4f0222950ee750a3d38dd80d03bce4cee07a3f63928fc47548383bcaf23093")
 arch=('amd64')
 incompatible=('debian:bullseye')
 repology=("project: git-delta")
+
+# ci matrix probe: git-delta-deb
