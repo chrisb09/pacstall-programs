@@ -15,3 +15,5 @@ package() {
   install -Dm755 "act" -t "${pkgdir}/usr/bin/"
   install -Dm644 "LICENSE" -t "${pkgdir}/usr/share/licenses/${gives}/"
 }
+
+# ci matrix probe: act-bin
