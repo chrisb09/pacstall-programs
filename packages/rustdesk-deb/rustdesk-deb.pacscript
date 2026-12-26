@@ -23,3 +23,5 @@ maintainer=(
 )
 
 # vim:set ft=sh ts=2 sw=2 et:
+
+# probe: ci-no-qa-api (4c29b379c)
