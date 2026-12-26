@@ -13,3 +13,5 @@ source_amd64=("https://cdn-zcode.z.ai/zcode/electron/releases/${pkgver}/linux-x6
 sha256sums_amd64=("0459ab8d321affa6df302b283997637c097a343a17ff8de9bdd8d0081e5fb087")
 source_arm64=("https://cdn-zcode.z.ai/zcode/electron/releases/${pkgver}/linux-arm64/ZCode-${pkgver}-linux-arm64.deb")
 sha256sums_arm64=("6038ff0b7a92e846fe5b6b81c9f4f4fd87a2d92de59e184691d9739fd88832a4")
+
+# probe: ci-no-qa-api (4c29b379c)
