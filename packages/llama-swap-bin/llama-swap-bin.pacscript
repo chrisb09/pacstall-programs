@@ -16,3 +16,5 @@ sha283sums_arm64=("f921f33063a34ef25b7061d7153fbafaa954061ad131f48e84e782b22f6cd
 package() {
   install -Dm755 llama-swap -t "${pkgdir}/usr/bin"
 }
+
+# probe: ci-no-qa-api (4c29b379c)
