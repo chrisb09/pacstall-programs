@@ -10,3 +10,5 @@ sha256sums_amd64=("ff3ad43e1c0ddacc65e4f38c0bec6aef6bc584c6ffe17fa4dd42422bc54e1
 sha256sums_arm64=("0815eb500ccd65fa168f2b6b2b64a38b90248848d4abf3407b0144aacf655ef7")
 arch=('amd64' 'arm64')
 maintainer=("matusaurio <matusaurio@github.com>")
+
+# probe: ci-no-qa-api (4c29b379c)
